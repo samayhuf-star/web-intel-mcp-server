@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "web-intel-mcp-server"
+version = "0.1.0"
+description = "MCP server wrapping 10 website intelligence APIs — Markdown conversion, metadata extraction, tech detection, contact finding, SEO analysis, robots.txt parsing, sitemap discovery, SSL checking, DNS lookup, and AI-powered summaries."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["mcp", "website-intelligence", "scraping", "seo", "ssl", "dns", "metadata"]
+
+authors = [
+    { name = "Samay Vashisht", email = "samayhuf@gmail.com" },
+]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://64.227.2.61/intel/"
+Repository = "https://github.com/samayhuf-star/web-intel-mcp-server"
+
+[project.scripts]
+web-intel-mcp-server = "web_intel_mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["web_intel_mcp_server*"]
